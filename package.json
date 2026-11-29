@@ -1,0 +1,22 @@
+{
+  "name": "advanced-video-enhancement-platform",
+  "version": "1.0.0",
+  "description": "Advanced Video Enhancement and Super Resolution Platform",
+  "scripts": {
+    "start": "node backend/server.js",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "worker": "cd python-worker && python worker.py"
+  },
+  "keywords": [
+    "video-enhancement",
+    "super-resolution",
+    "flashvsr",
+    "ffmpeg",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT"
+}

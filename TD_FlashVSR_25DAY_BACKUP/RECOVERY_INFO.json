@@ -1,0 +1,11 @@
+{
+  "project": "TD-FlashVSR",
+  "backup_created": "2026-11-14T18:48:16.030876",
+  "source_folder": "/kaggle/working/FlashVSR",
+  "weights_dataset": "srivardhan12/td-flashvsr-weights-srivardhan12",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "cuda_available": true,
+  "important_output": "examples/WanVSR/results/TD_FlashVSR_5SEC_STREAMING.mp4",
+  "note": "Main four model weights are excluded; recover them from the persistent Kaggle Dataset."
+}

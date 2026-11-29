@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Start Platform (Backend + Frontend)",
+      "skipFiles": ["<node_internals>/**"],
+      "program": "${workspaceFolder}/backend/server.js",
+      "restart": true,
+      "console": "integratedTerminal",
+      "env": {
+        "PORT": "5000",
+        "NODE_ENV": "development"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Run E2E Tests",
+      "skipFiles": ["<node_internals>/**"],
+      "program": "${workspaceFolder}/test_e2e.js",
+      "console": "integratedTerminal"
+    }
+  ]
+}

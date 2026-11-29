@@ -1,0 +1,37 @@
+# Node & React build files
+
+node_modules/
+dist/
+build/
+.vite/
+
+# Python virtual environment & cache
+
+venv/
+.venv/
+env/
+**pycache**/
+_.pyc
+_.pyo
+
+# Environment secrets & logs
+
+.env
+.env.local
+\*.log
+
+# Large local videos & temporary uploads/outputs (GitHub size limit safety)
+
+uploads/
+outputs/
+temp/
+_.mp4
+_.webm
+_.avi
+_.mov
+\*.mkv
+
+# OS / VS Code local clutter
+
+.DS_Store
+Thumbs.db

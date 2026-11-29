@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Full App (Port 5000)",
+      "type": "shell",
+      "command": "node backend/server.js",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Start Frontend Dev (Vite Port 3000)",
+      "type": "shell",
+      "command": "cd frontend && npm run dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Backend Dev (Node --watch)",
+      "type": "shell",
+      "command": "cd backend && npm run dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Rebuild Frontend",
+      "type": "shell",
+      "command": "cd frontend && npm run build",
+      "problemMatcher": []
+    }
+  ]
+}
