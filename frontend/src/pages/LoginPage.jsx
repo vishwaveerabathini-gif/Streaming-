@@ -3,6 +3,19 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Video, ArrowRight, AlertCircle, Loader2 } from 'lucide-react';
 
+const toErrMsg = (e, fb) => {
+  const v =
+    e?.response?.data?.error ??
+    e?.response?.data?.detail ??
+    e?.response?.data?.message ??
+    e?.message ??
+    e;
+  if (!v) return fb;
+  if (typeof v === 'string') return v;
+  if (typeof v === 'object') return v.message || v.detail || v.code || fb;
+  return String(v);
+};
+
 const LoginPage = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -20,7 +33,7 @@ const LoginPage = () => {
       await login(email, password);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.error || 'Failed to sign in. Check your credentials.');
+      setError(toErrMsg(err, 'Failed to sign in. Check your credentials.'));
     } finally {
       setLoading(false);
     }

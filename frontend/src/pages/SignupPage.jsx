@@ -3,6 +3,19 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Video, ArrowRight, AlertCircle, Loader2 } from 'lucide-react';
 
+const toErrMsg = (e, fb) => {
+  const v =
+    e?.response?.data?.error ??
+    e?.response?.data?.detail ??
+    e?.response?.data?.message ??
+    e?.message ??
+    e;
+  if (!v) return fb;
+  if (typeof v === 'string') return v;
+  if (typeof v === 'object') return v.message || v.detail || v.code || fb;
+  return String(v);
+};
+
 const SignupPage = () => {
   const [username, setUsername] = useState('');
   const [email, setEmail] = useState('');
@@ -26,7 +39,7 @@ const SignupPage = () => {
       await signup(username, email, password);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.error || 'Registration failed.');
+      setError(toErrMsg(err, 'Registration failed.'));
     } finally {
       setLoading(false);
     }

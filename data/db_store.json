@@ -420,6 +420,72 @@
       },
       "createdAt": "2026-11-29T07:03:27.612Z",
       "updatedAt": "2026-11-29T07:03:27.612Z"
+    },
+    {
+      "_id": "6b12cdcf0303756f0ce65cfb",
+      "status": "COMPLETED",
+      "latestJobId": "c94cc894-139d-40e6-984b-2e6d7b2ad172",
+      "latestOutput": {
+        "fileName": "normal_sr_c94cc894-139d-40e6-984b-2e6d7b2ad172.mp4",
+        "filePath": "D:\\streaming\\outputs\\normal_sr_c94cc894-139d-40e6-984b-2e6d7b2ad172.mp4",
+        "mode": "NORMAL_SR",
+        "config": {
+          "scale": 1,
+          "model": "FlashVSR-Compact-2x",
+          "targetPixels": 1422,
+          "targetWidth": 800,
+          "targetHeight": 1422,
+          "outputResolution": "800x1422",
+          "validation": {
+            "supported": true,
+            "inputResolution": "720x1280",
+            "targetResolution": "800x1422",
+            "targetWidth": 800,
+            "targetHeight": 1422,
+            "estimatedVramMb": 1924,
+            "mode": "NORMAL_SR"
+          }
+        },
+        "completedAt": "2026-12-04T14:28:04.248Z",
+        "metadata": {
+          "duration": 10,
+          "width": 800,
+          "height": 1422,
+          "resolutionLabel": "1080p",
+          "fps": 24,
+          "frames": 240,
+          "frameCountEstimated": false,
+          "bitrate": 5067103,
+          "codec": "h264",
+          "audioCodec": "aac",
+          "fileSize": 6506777,
+          "formatName": "mov,mp4,m4a,3gp,3g2,mj2"
+        }
+      },
+      "userId": "6b03d159822ee448e3953181",
+      "name": "Animated_lion_and_panther_auction_ad5af631",
+      "originalFileName": "Animated_lion_and_panther_auction_ad5af631.mp4",
+      "storedFileName": "video_1796394441982_82d79b6d.mp4",
+      "filePath": "D:\\streaming\\uploads\\video_1796394441982_82d79b6d.mp4",
+      "thumbnailFileName": "thumb_video_1796394441982_82d79b6d.jpg",
+      "mimeType": "video/mp4",
+      "fileSize": 6507616,
+      "metadata": {
+        "duration": 10,
+        "width": 720,
+        "height": 1280,
+        "resolutionLabel": "1080p",
+        "fps": 24,
+        "frames": 240,
+        "frameCountEstimated": false,
+        "bitrate": 4272060,
+        "codec": "h264",
+        "audioCodec": "aac",
+        "fileSize": 6507616,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2"
+      },
+      "createdAt": "2026-12-04T14:27:27.759Z",
+      "updatedAt": "2026-12-04T14:28:04.252Z"
     }
   ],
   "jobs": [
@@ -1049,6 +1115,53 @@
       "outputFilePath": "D:\\streaming\\outputs\\normal_sr_770c6d78-c3f8-4102-b294-f9495e618f33.mp4",
       "outputFileName": "normal_sr_770c6d78-c3f8-4102-b294-f9495e618f33.mp4",
       "createdAt": "2026-11-28T17:31:25.597Z",
+      "outputMetadata": {
+        "duration": 10,
+        "width": 800,
+        "height": 1422,
+        "resolutionLabel": "1080p",
+        "fps": 24,
+        "frames": 240,
+        "frameCountEstimated": false,
+        "bitrate": 5067103,
+        "codec": "h264",
+        "audioCodec": "aac",
+        "fileSize": 6506777,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2"
+      }
+    },
+    {
+      "_id": "6b12cddc0303756f0ce65cfc",
+      "progress": 100,
+      "errorMessage": null,
+      "startedAt": "2026-12-04T14:27:40.786Z",
+      "completedAt": "2026-12-04T14:28:04.248Z",
+      "jobId": "c94cc894-139d-40e6-984b-2e6d7b2ad172",
+      "projectId": "6b12cdcf0303756f0ce65cfb",
+      "userId": "6b03d159822ee448e3953181",
+      "mode": "NORMAL_SR",
+      "status": "COMPLETED",
+      "config": {
+        "scale": 1,
+        "model": "FlashVSR-Compact-2x",
+        "targetPixels": 1422,
+        "targetWidth": 800,
+        "targetHeight": 1422,
+        "outputResolution": "800x1422",
+        "validation": {
+          "supported": true,
+          "inputResolution": "720x1280",
+          "targetResolution": "800x1422",
+          "targetWidth": 800,
+          "targetHeight": 1422,
+          "estimatedVramMb": 1924,
+          "mode": "NORMAL_SR"
+        }
+      },
+      "inputFilePath": "D:\\streaming\\uploads\\video_1796394441982_82d79b6d.mp4",
+      "outputFilePath": "D:\\streaming\\outputs\\normal_sr_c94cc894-139d-40e6-984b-2e6d7b2ad172.mp4",
+      "outputFileName": "normal_sr_c94cc894-139d-40e6-984b-2e6d7b2ad172.mp4",
+      "createdAt": "2026-12-04T14:27:40.779Z",
       "outputMetadata": {
         "duration": 10,
         "width": 800,
